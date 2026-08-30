@@ -78,7 +78,7 @@ description: "Task list for Rock-Paper-Scissors CLI"
 
 **Purpose**: Confirm the DoD — app runs and the happy path works end-to-end
 
-- [ ] T007 Run the happy-path smoke test per `quickstart.md`: `printf 'rock\ny\npaper\nn\n' | python3 main.py`, and confirm one round plays, play-again starts a second round, and quit exits cleanly with a closing message (SC-001, SC-002, SC-003).
+- [x] T007 Run the happy-path smoke test per `quickstart.md`: `printf 'rock\ny\npaper\nn\n' | python3 main.py`, and confirm one round plays, play-again starts a second round, and quit exits cleanly with a closing message (SC-001, SC-002, SC-003).
 
 ---
 
